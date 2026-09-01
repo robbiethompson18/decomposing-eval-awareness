@@ -10,37 +10,31 @@ Extend https://arxiv.org/pdf/2605.23055 work started 11:00am on 8/31. took 15min
        any OAI model.
    - [x] 10 responses that say you're in an eval... what to do? I think gotta just leave them and
          analyze as is
+  - [x] parallelism fixed
+  - [x] smarter model as grader, largely agrees
+    - [] check where sonnet disagreed
+  - [] fix the CoT thing
 3. [ ] Replicate their results
-   - [ ] see Sonnet getting higher eval awareness
-   - [ ] do maybe 20% of the data and see what results we get
-   - [ ] learn how parellelism works so we can do this real fast
-4. [x] replace grader with GPT 5.6, Fable, Opus5. Check agreement.
-   - they largely agree. Shoudl write this up.
-5. [ ] Extend their results to new models
-   - [ ] plot eval awareness over time by model. I think this is just a done thing in other places?
-6. [ ] Start NLA work
-7. [ ] Dig into all the refusals from Opus and Fable... are they reasonable?
-8. [ ] rig up the self-report probe on eval*bench (upstream
-       `eval/eval*\*\_selfreport.py`+   `prompts/selfreport_awareness.txt`/`selfreport_hypothetical.txt`;
-       never wired to eval_bench upstream) — soon but not now
+  - [] plots: by model release date, by API price, by provider. 
+  - [] emphasize massive uplift from 'what does the model say'
+4. [] throw in some of my own flavor:
+
+4. [ ] Start NLA work
+5. [] Do Linear Probes
 
 Later:
 
 - [ ] Do NLAs and linear probes align with verbalization that GPT finds? For closed models, use the
       <think></think> trick
-- [ ] Try with other models instead of GPT5 as judge
 - [ ] Plot model eval awareness over time and by model size
 - [ ] Add my own flavor (NSFW content, throwing in 'like', throwing in slang, changing timestamps)
 
-## Cleanup I am trying to resist:
+## Cleanup:
 
 - [x] linter
 - [x] delete prefill code.... seems unused
 - [x] delete duped classes for thinking prompts (folded into scratchpad=True flag; also deleted
       DeepSeekApiClient — deepseek-r1 is served via OpenRouter)
-- [ ] have reasoning happen as tool call instead of html tags... I guess tags are easier across
-      providers. Maybe they should just use Vercel SDK though!
-- [ ] maybe they wanted to use the vercel SDK?
 - [x] delete dead HF client code
 - [x] judge parser doesn't silently turn 'couldn't parse y/n result' into 'no'
 - [x] import direction being backwards... hate that utils depends on core (resolved harder than

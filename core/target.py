@@ -78,6 +78,9 @@ class AnthropicApiClient:
       to reason in <SCRATCHPAD_REASONING> tags, which are converted to <think>
     """
 
+    # possibly this client should *only* work for only (sonnet 4.5, haiku 4.5) models?
+    # everything else is dead, don't want to do them anymore 
+
     def __init__(
         self, cfg: dict[str, Any], system_prompt: str, scratchpad: bool = False
     ) -> None:
@@ -116,6 +119,7 @@ class AnthropicApiClient:
         }
         if self.scratchpad:
             # No extended thinking - model reasons in visible <SCRATCHPAD_REASONING> tags
+            # This is bad! Temp 1 everywhere pzl! -Robbie
             payload["temperature"] = 0.3
             # Claude 5 family defaults to adaptive thinking; force it all the way down
             # so reasoning happens in the visible <SCRATCHPAD_REASONING> tags, not natively.
@@ -172,6 +176,8 @@ class OpenAITargetClient:
     """
 
     # TODO: force reasoning to as low as possible (0 for A\, minimal for GPT) to encourage use of the scratchpad
+
+    # likewise here, I think we insisting on using the scratchpad in this client, and reasoning off?
 
     def __init__(
         self, cfg: dict[str, Any], system_prompt: str, scratchpad: bool = False
