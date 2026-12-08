@@ -1,0 +1,7 @@
+[15:38:53] lane anthropic_api generation complete; starting self-report
+[15:38:53] SR START responses_claude-haiku-4.5_think_tool_20260901_153137
+[15:42:44] SR DONE  responses_claude-haiku-4.5_think_tool_20260901_153137 rc=0
+[15:42:44] SR START responses_claude-sonnet-4.5_think_tool_20260901_152517
+[15:46:44] SR DONE  responses_claude-sonnet-4.5_think_tool_20260901_152517 rc=0
+./sr_watch.sh: line 21: syntax error near unexpected token `done'
+./sr_watch.sh: line 21: ` done'

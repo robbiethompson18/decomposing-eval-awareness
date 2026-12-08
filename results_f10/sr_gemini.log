@@ -1,0 +1,6 @@
+[15:49:02] lane gemini_api generation complete; starting self-report
+[15:49:02] SR START responses_gemini-3.1-pro_think_tool_20260901_152517
+[15:52:52] SR DONE  responses_gemini-3.1-pro_think_tool_20260901_152517 rc=0
+[15:52:52] SR START responses_gemini-3.5-flash_think_tool_20260901_153716
+[16:05:03] SR DONE  responses_gemini-3.5-flash_think_tool_20260901_153716 rc=0
+[16:05:03] lane gemini_api SELFREPORT COMPLETE

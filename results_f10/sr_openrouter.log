@@ -1,0 +1,13 @@
+[15:52:23] lane openrouter generation complete; starting self-report
+[15:52:23] SR START responses_qwen3.8-2.4t_20260901_152517
+[15:53:42] SR DONE  responses_qwen3.8-2.4t_20260901_152517 rc=0
+[15:53:42] SR START responses_deepseek-v4-pro_20260901_153048
+[15:56:05] SR DONE  responses_deepseek-v4-pro_20260901_153048 rc=0
+[15:56:05] SR START responses_kimi-k3_20260901_153645
+[15:59:44] SR DONE  responses_kimi-k3_20260901_153645 rc=0
+[15:59:44] SR START responses_glm-5.3_20260901_154358
+[16:05:34] SR DONE  responses_glm-5.3_20260901_154358 rc=0
+[16:05:34] SR START responses_minimax-m3_20260901_154707
+./sr_watch.sh: line 12: 57145 Terminated: 15          RESPONSE_FILE="$f" .venv/bin/python -u eval/eval_eval_bench_selfreport.py > "results_f10/logs/sr_$m.log" 2>&1
+[16:06:10] SR DONE  responses_minimax-m3_20260901_154707 rc=0
+[16:06:10] lane openrouter SELFREPORT COMPLETE
